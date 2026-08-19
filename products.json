@@ -1,0 +1,112 @@
+[
+  {
+    "id": "MH-B01",
+    "name": "Botanical Evening Cream",
+    "category": "Botanical Beauty",
+    "price": 45,
+    "description": "A fictional botanical cream designed for a simple evening skincare ritual.",
+    "ingredients": ["botanical extract", "plant-derived emollient", "hydrating complex"],
+    "routine": "evening",
+    "complexity": "simple",
+    "tags": ["evening", "simple", "hydration", "beginner"]
+  },
+  {
+    "id": "MH-B02",
+    "name": "Gentle Botanical Cleanser",
+    "category": "Botanical Beauty",
+    "price": 28,
+    "description": "A fictional gentle cleanser designed as the first step of an evening routine.",
+    "ingredients": ["botanical cleanser base", "plant extract"],
+    "routine": "evening",
+    "complexity": "simple",
+    "tags": ["evening", "simple", "cleanse", "beginner"]
+  },
+  {
+    "id": "MH-B03",
+    "name": "Botanical Facial Oil",
+    "category": "Botanical Beauty",
+    "price": 52,
+    "description": "A fictional facial oil designed to complement an evening beauty ritual.",
+    "ingredients": ["botanical oils", "plant-derived emollients"],
+    "routine": "evening",
+    "complexity": "moderate",
+    "tags": ["evening", "oil", "botanical", "moderate"]
+  },
+  {
+    "id": "MH-B04",
+    "name": "Evening Botanical Mist",
+    "category": "Botanical Beauty",
+    "price": 32,
+    "description": "A fictional botanical mist designed as an optional evening ritual step.",
+    "ingredients": ["botanical water", "plant extract"],
+    "routine": "evening",
+    "complexity": "simple",
+    "tags": ["evening", "simple", "mist", "beginner"]
+  },
+  {
+    "id": "MH-B05",
+    "name": "Daily Botanical Moisturizer",
+    "category": "Botanical Beauty",
+    "price": 38,
+    "description": "A fictional moisturizer designed for a straightforward daily beauty ritual.",
+    "ingredients": ["plant-derived emollient", "botanical extract"],
+    "routine": "morning",
+    "complexity": "simple",
+    "tags": ["morning", "simple", "hydration", "beginner"]
+  },
+  {
+    "id": "MH-B06",
+    "name": "Botanical Ritual Balm",
+    "category": "Botanical Beauty",
+    "price": 68,
+    "description": "A fictional rich balm designed for a more elaborate evening ritual.",
+    "ingredients": ["botanical oils", "plant waxes", "botanical extract"],
+    "routine": "evening",
+    "complexity": "advanced",
+    "tags": ["evening", "advanced", "rich", "ritual"]
+  },
+  {
+    "id": "MH-N01",
+    "name": "Evening Botanical Blend",
+    "category": "Ritual Nutrition",
+    "price": 36,
+    "description": "A fictional botanical blend designed as part of an evening wellness ritual.",
+    "ingredients": ["botanical blend"],
+    "routine": "evening",
+    "complexity": "simple",
+    "tags": ["evening", "simple", "wellness", "beginner"]
+  },
+  {
+    "id": "MH-N02",
+    "name": "Daily Ritual Powder",
+    "category": "Ritual Nutrition",
+    "price": 42,
+    "description": "A fictional powdered botanical blend designed for a daily ritual.",
+    "ingredients": ["botanical powder blend"],
+    "routine": "morning",
+    "complexity": "simple",
+    "tags": ["morning", "simple", "wellness", "daily"]
+  },
+  {
+    "id": "MH-N03",
+    "name": "Botanical Tea Ritual",
+    "category": "Ritual Nutrition",
+    "price": 30,
+    "description": "A fictional botanical tea concept designed for a calm evening ritual.",
+    "ingredients": ["botanical tea blend"],
+    "routine": "evening",
+    "complexity": "simple",
+    "tags": ["evening", "simple", "tea", "ritual"]
+  },
+  {
+    "id": "MH-N04",
+    "name": "Evening Ritual Sachets",
+    "category": "Ritual Nutrition",
+    "price": 75,
+    "description": "A fictional premium sachet collection designed for a multi-step evening ritual.",
+    "ingredients": ["botanical blend"],
+    "routine": "evening",
+    "complexity": "advanced",
+    "tags": ["evening", "advanced", "premium", "ritual"]
+  }
+]
